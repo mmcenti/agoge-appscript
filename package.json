@@ -1,0 +1,19 @@
+{
+    "name": "agoge-appscript",
+    "version": "1.0.0",
+    "description": "",
+    "main": "75medium.js",
+    "scripts": {
+        "build": "tsc && cp appsscript.json dist/",
+        "push": "clasp push",
+        "watch": "tsc --watch",
+        "test": "node --test tests"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/google-apps-script": "^2.0.7",
+        "typescript": "^5.9.3"
+    }
+}
